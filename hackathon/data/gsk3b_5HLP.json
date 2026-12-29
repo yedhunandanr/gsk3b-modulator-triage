@@ -1,0 +1,35 @@
+{
+    "mode": "entry",
+    "pdb_ids": [
+        "5HLP"
+    ],
+    "results": [
+        {
+            "pdb_id": "5HLP",
+            "title": "X-RAY CRYSTAL STRUCTURE OF GSK3B IN COMPLEX WITH BRD3937",
+            "experimental_method": "X-ray",
+            "resolution": 2.45,
+            "deposit_date": "2016-01-15T00:00:00.000+00:00",
+            "initial_release_date": "2016-05-25T00:00:00.000+00:00",
+            "revision_date": "2024-11-20T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 1,
+            "assembly_count": 2,
+            "unit_cell": {
+                "a": 65.048,
+                "b": 67.667,
+                "c": 67.77,
+                "alpha": 79.67,
+                "beta": 76.66,
+                "gamma": 88.92
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "65A",
+                    "name": "4-(2-methoxyphenyl)-3,7,7-trimethyl-1,6,7,8-tetrahydro-5H-pyrazolo[3,4-b]quinolin-5-one"
+                }
+            ]
+        }
+    ]
+}

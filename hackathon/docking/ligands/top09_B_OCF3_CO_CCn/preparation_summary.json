@@ -1,0 +1,19 @@
+[
+  {
+    "name": "top09_B_OCF3_CO_CCn",
+    "success": true,
+    "input_smiles": "CCn1cc(C2=C(c3coc4cc(CO)ccc34)C(=O)NC2=O)c2cc(OC(F)(F)F)ccc21",
+    "canonical_smiles": "CCn1cc(C2=C(c3coc4cc(CO)ccc34)C(=O)NC2=O)c2cc(OC(F)(F)F)ccc21",
+    "formal_charge": 0,
+    "num_atoms": 34,
+    "num_heavy_atoms": 34,
+    "molecular_weight": 470.108956,
+    "num_rotatable_bonds": 5,
+    "state_index": 0,
+    "protomer_index": null,
+    "tautomer_index": null,
+    "sdf_file": "docking/ligands/top09_B_OCF3_CO_CCn/top09_B_OCF3_CO_CCn/top09_B_OCF3_CO_CCn.sdf",
+    "warnings": [],
+    "error": null
+  }
+]

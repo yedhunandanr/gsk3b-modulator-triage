@@ -1,0 +1,15 @@
+# QSAR / SAR / design (system python)
+numpy>=2.0
+pandas>=2.0
+scikit-learn>=1.4
+rdkit>=2024.03
+joblib>=1.3
+
+# Docking (separate venv, python 3.12)
+#   uv venv --python 3.12 .venv-dock
+#   uv pip install --python .venv-dock/bin/python vina openmm pdbfixer meeko rdkit numpy scipy
+vina==1.2.7
+openmm>=8.0
+pdbfixer>=1.8
+meeko>=0.6
+scipy>=1.10

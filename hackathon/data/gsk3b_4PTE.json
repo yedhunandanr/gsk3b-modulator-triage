@@ -1,0 +1,35 @@
+{
+    "mode": "entry",
+    "pdb_ids": [
+        "4PTE"
+    ],
+    "results": [
+        {
+            "pdb_id": "4PTE",
+            "title": "Structure of a carvoxamide compound (15) (N-[4-(ISOQUINOLIN-7-YL)PYRIDIN-2-YL]CYCLOPROPANECARBOXAMIDE) to GSK3b",
+            "experimental_method": "X-ray",
+            "resolution": 2.033,
+            "deposit_date": "2014-03-10T00:00:00.000+00:00",
+            "initial_release_date": "2015-04-08T00:00:00.000+00:00",
+            "revision_date": "2024-02-28T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 1,
+            "assembly_count": 1,
+            "unit_cell": {
+                "a": 81.642,
+                "b": 83.514,
+                "c": 178.238,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 90.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "2WF",
+                    "name": "N-[4-(isoquinolin-7-yl)pyridin-2-yl]cyclopropanecarboxamide"
+                }
+            ]
+        }
+    ]
+}

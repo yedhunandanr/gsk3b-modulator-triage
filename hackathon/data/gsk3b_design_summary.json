@@ -1,0 +1,9 @@
+{
+  "n_designed": 360,
+  "triage_top1_pred_ridge": 9.611000697518865,
+  "triage_top25_cutoff_pred_ridge": 8.291306691721015,
+  "n_beat_top1": 1,
+  "n_beat_top25": 74,
+  "best_designed_ridge": 9.872627258300781,
+  "best_designed_rf": 8.821706176137385
+}

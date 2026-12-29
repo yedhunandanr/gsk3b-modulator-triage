@@ -1,0 +1,371 @@
+{
+    "mode": "search",
+    "query": {
+        "text": "GSK3B",
+        "organism": null,
+        "resolution_max": 2.5,
+        "methods": [
+            "X-RAY DIFFRACTION"
+        ],
+        "max_results": 10
+    },
+    "pdb_ids": [
+        "9HVX",
+        "4J71",
+        "3SAY",
+        "9HM1",
+        "3I4B",
+        "4PTE",
+        "4PTG",
+        "5HLP",
+        "6H0U",
+        "8XN6"
+    ],
+    "results": [
+        {
+            "pdb_id": "9HVX",
+            "title": "Toxoplasma gondii GSK3b bound to LY2090314",
+            "experimental_method": "X-ray",
+            "resolution": 2.1,
+            "deposit_date": "2025-01-02T00:00:00.000+00:00",
+            "initial_release_date": "2025-10-15T00:00:00.000+00:00",
+            "revision_date": "2025-12-03T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 2,
+            "assembly_count": 1,
+            "unit_cell": {
+                "a": 56.0,
+                "b": 120.84,
+                "c": 49.95,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 90.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "A1IYF",
+                    "name": "LY-2090314"
+                },
+                {
+                    "entity_id": "3",
+                    "comp_id": "MG",
+                    "name": "MAGNESIUM ION"
+                }
+            ],
+            "search_score": 0.9865934243000309
+        },
+        {
+            "pdb_id": "4J71",
+            "title": "Crystal Structure of GSK3b in complex with inhibitor 1R",
+            "experimental_method": "X-ray",
+            "resolution": 2.31,
+            "deposit_date": "2013-02-12T00:00:00.000+00:00",
+            "initial_release_date": "2013-03-20T00:00:00.000+00:00",
+            "revision_date": "2024-11-20T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 3,
+            "assembly_count": 2,
+            "unit_cell": {
+                "a": 63.38,
+                "b": 67.116,
+                "c": 67.44,
+                "alpha": 99.8,
+                "beta": 102.94,
+                "gamma": 89.94
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "1JX",
+                    "name": "(2R)-2-methyl-1,4-dihydropyrido[2,3-b]pyrazin-3(2H)-one"
+                },
+                {
+                    "entity_id": "3",
+                    "comp_id": "SO4",
+                    "name": "SULFATE ION"
+                },
+                {
+                    "entity_id": "4",
+                    "comp_id": "CL",
+                    "name": "CHLORIDE ION"
+                }
+            ],
+            "search_score": 0.8740192778608821
+        },
+        {
+            "pdb_id": "3SAY",
+            "title": "Crystal structure of human glycogen synthase kinase 3 beta (GSK3b) in complex with inhibitor 142",
+            "experimental_method": "X-ray",
+            "resolution": 2.231,
+            "deposit_date": "2011-06-03T00:00:00.000+00:00",
+            "initial_release_date": "2012-06-13T00:00:00.000+00:00",
+            "revision_date": "2024-11-06T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 4,
+            "assembly_count": 2,
+            "unit_cell": {
+                "a": 67.52,
+                "b": 110.78,
+                "c": 67.91,
+                "alpha": 90.0,
+                "beta": 97.08,
+                "gamma": 90.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "OFT",
+                    "name": "(3Z)-N,N-diethyl-3-[(3E)-3-(hydroxyimino)-1,3-dihydro-2H-indol-2-ylidene]-2-oxo-2,3-dihydro-1H-indole-5-sulfonamide"
+                },
+                {
+                    "entity_id": "3",
+                    "comp_id": "MLA",
+                    "name": "MALONIC ACID"
+                },
+                {
+                    "entity_id": "4",
+                    "comp_id": "FMT",
+                    "name": "FORMIC ACID"
+                },
+                {
+                    "entity_id": "5",
+                    "comp_id": "MPD",
+                    "name": "(4S)-2-METHYL-2,4-PENTANEDIOL"
+                }
+            ],
+            "search_score": 0.8560074475829909
+        },
+        {
+            "pdb_id": "9HM1",
+            "title": "Crystal structure of GSK3b in complex with N-(4-{5-[(2-aminoethyl)sulfamoyl]thiophen-2-yl}pyridin-2-yl)cyclopropanecarboxamide inhibitor",
+            "experimental_method": "X-ray",
+            "resolution": 2.45,
+            "deposit_date": "2024-12-06T00:00:00.000+00:00",
+            "initial_release_date": "2026-06-17T00:00:00.000+00:00",
+            "revision_date": "2026-06-17T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 1,
+            "assembly_count": 1,
+            "unit_cell": {
+                "a": 95.423,
+                "b": 95.423,
+                "c": 82.688,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 120.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "A1IV9",
+                    "name": "N-(4-{5-[(2-aminoethyl)sulfamoyl]thiophen-2-yl}pyridin-2-yl)cyclopropanecarboxamide"
+                }
+            ],
+            "search_score": 0.8448060019445329
+        },
+        {
+            "pdb_id": "3I4B",
+            "title": "Crystal structure of GSK3b in complex with a pyrimidylpyrrole inhibitor",
+            "experimental_method": "X-ray",
+            "resolution": 2.3,
+            "deposit_date": "2009-07-01T00:00:00.000+00:00",
+            "initial_release_date": "2010-01-12T00:00:00.000+00:00",
+            "revision_date": "2024-04-03T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 1,
+            "assembly_count": 1,
+            "unit_cell": {
+                "a": 82.75,
+                "b": 86.1,
+                "c": 178.29,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 90.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "Z48",
+                    "name": "N-[(1S)-2-hydroxy-1-phenylethyl]-4-[5-methyl-2-(phenylamino)pyrimidin-4-yl]-1H-pyrrole-2-carboxamide"
+                }
+            ],
+            "search_score": 0.8354779993176948
+        },
+        {
+            "pdb_id": "4PTE",
+            "title": "Structure of a carvoxamide compound (15) (N-[4-(ISOQUINOLIN-7-YL)PYRIDIN-2-YL]CYCLOPROPANECARBOXAMIDE) to GSK3b",
+            "experimental_method": "X-ray",
+            "resolution": 2.033,
+            "deposit_date": "2014-03-10T00:00:00.000+00:00",
+            "initial_release_date": "2015-04-08T00:00:00.000+00:00",
+            "revision_date": "2024-02-28T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 1,
+            "assembly_count": 1,
+            "unit_cell": {
+                "a": 81.642,
+                "b": 83.514,
+                "c": 178.238,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 90.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "2WF",
+                    "name": "N-[4-(isoquinolin-7-yl)pyridin-2-yl]cyclopropanecarboxamide"
+                }
+            ],
+            "search_score": 0.8354779993176948
+        },
+        {
+            "pdb_id": "4PTG",
+            "title": "Structure of a carboxamine compound (26) (2-{2-[(CYCLOPROPYLCARBONYL)AMINO]PYRIDIN-4-YL}-4-METHOXYPYRIMIDINE-5-CARBOXAMIDE) to GSK3b",
+            "experimental_method": "X-ray",
+            "resolution": 2.361,
+            "deposit_date": "2014-03-10T00:00:00.000+00:00",
+            "initial_release_date": "2015-04-08T00:00:00.000+00:00",
+            "revision_date": "2024-02-28T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 1,
+            "assembly_count": 2,
+            "unit_cell": {
+                "a": 81.197,
+                "b": 83.372,
+                "c": 177.416,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 90.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "2WG",
+                    "name": "2-{2-[(cyclopropylcarbonyl)amino]pyridin-4-yl}-4-methoxypyrimidine-5-carboxamide"
+                }
+            ],
+            "search_score": 0.8354779993176948
+        },
+        {
+            "pdb_id": "5HLP",
+            "title": "X-RAY CRYSTAL STRUCTURE OF GSK3B IN COMPLEX WITH BRD3937",
+            "experimental_method": "X-ray",
+            "resolution": 2.45,
+            "deposit_date": "2016-01-15T00:00:00.000+00:00",
+            "initial_release_date": "2016-05-25T00:00:00.000+00:00",
+            "revision_date": "2024-11-20T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 1,
+            "assembly_count": 2,
+            "unit_cell": {
+                "a": 65.048,
+                "b": 67.667,
+                "c": 67.77,
+                "alpha": 79.67,
+                "beta": 76.66,
+                "gamma": 88.92
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "65A",
+                    "name": "4-(2-methoxyphenyl)-3,7,7-trimethyl-1,6,7,8-tetrahydro-5H-pyrazolo[3,4-b]quinolin-5-one"
+                }
+            ],
+            "search_score": 0.8354779993176948
+        },
+        {
+            "pdb_id": "6H0U",
+            "title": "Glycogen synthase kinase-3 beta (GSK3) complex with a covalent [1,2,4]triazolo[1,5-a][1,3,5]triazine inhibitor",
+            "experimental_method": "X-ray",
+            "resolution": 2.3,
+            "deposit_date": "2018-07-10T00:00:00.000+00:00",
+            "initial_release_date": "2019-05-15T00:00:00.000+00:00",
+            "revision_date": "2025-10-01T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 5,
+            "assembly_count": 1,
+            "unit_cell": {
+                "a": 86.803,
+                "b": 94.542,
+                "c": 106.579,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 90.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "FKB",
+                    "name": "(2~{R})-3-[7-azanyl-5-(cyclohexylamino)-[1,2,4]triazolo[1,5-a][1,3,5]triazin-2-yl]-2-cyano-propanamide"
+                },
+                {
+                    "entity_id": "3",
+                    "comp_id": "MLI",
+                    "name": "MALONATE ION"
+                },
+                {
+                    "entity_id": "4",
+                    "comp_id": "GOL",
+                    "name": "GLYCEROL"
+                },
+                {
+                    "entity_id": "5",
+                    "comp_id": "CL",
+                    "name": "CHLORIDE ION"
+                },
+                {
+                    "entity_id": "6",
+                    "comp_id": "NA",
+                    "name": "SODIUM ION"
+                }
+            ],
+            "search_score": 0.8354779993176948
+        },
+        {
+            "pdb_id": "8XN6",
+            "title": "The Crystal Structure of GSK3b from Biortus.",
+            "experimental_method": "X-ray",
+            "resolution": 2.4,
+            "deposit_date": "2023-12-29T00:00:00.000+00:00",
+            "initial_release_date": "2024-01-24T00:00:00.000+00:00",
+            "revision_date": "2024-01-24T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 4,
+            "assembly_count": 1,
+            "unit_cell": {
+                "a": 82.694,
+                "b": 85.429,
+                "c": 178.091,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 90.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "ANP",
+                    "name": "PHOSPHOAMINOPHOSPHONIC ACID-ADENYLATE ESTER"
+                },
+                {
+                    "entity_id": "3",
+                    "comp_id": "MG",
+                    "name": "MAGNESIUM ION"
+                },
+                {
+                    "entity_id": "4",
+                    "comp_id": "EDO",
+                    "name": "1,2-ETHANEDIOL"
+                },
+                {
+                    "entity_id": "5",
+                    "comp_id": "PEG",
+                    "name": "DI(HYDROXYETHYL)ETHER"
+                }
+            ],
+            "search_score": 0.8205253164070969
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "name": "top06_A_OCH2CH3_CO_Bn",
+    "success": true,
+    "input_smiles": "CCOCc1cccc2c(C3=C(c4coc5cc(CO)ccc45)C(=O)NC3=O)cn(Cc3ccccc3)c12",
+    "canonical_smiles": "CCOCc1cccc2c(C3=C(c4coc5cc(CO)ccc45)C(=O)NC3=O)cn(Cc3ccccc3)c12",
+    "formal_charge": 0,
+    "num_atoms": 38,
+    "num_heavy_atoms": 38,
+    "molecular_weight": 506.184172,
+    "num_rotatable_bonds": 8,
+    "state_index": 0,
+    "protomer_index": null,
+    "tautomer_index": null,
+    "sdf_file": "docking/ligands/top06_A_OCH2CH3_CO_Bn/top06_A_OCH2CH3_CO_Bn/top06_A_OCH2CH3_CO_Bn.sdf",
+    "warnings": [],
+    "error": null
+  }
+]

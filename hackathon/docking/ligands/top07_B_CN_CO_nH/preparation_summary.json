@@ -1,0 +1,19 @@
+[
+  {
+    "name": "top07_B_CN_CO_nH",
+    "success": true,
+    "input_smiles": "[nH]1cc(C2=C(c3coc4cc(CO)ccc34)C(=O)NC2=O)c2cc(C#N)ccc21",
+    "canonical_smiles": "N#Cc1ccc2[nH]cc(C3=C(c4coc5cc(CO)ccc45)C(=O)NC3=O)c2c1",
+    "formal_charge": 0,
+    "num_atoms": 29,
+    "num_heavy_atoms": 29,
+    "molecular_weight": 383.090606,
+    "num_rotatable_bonds": 3,
+    "state_index": 0,
+    "protomer_index": null,
+    "tautomer_index": null,
+    "sdf_file": "docking/ligands/top07_B_CN_CO_nH/top07_B_CN_CO_nH/top07_B_CN_CO_nH.sdf",
+    "warnings": [],
+    "error": null
+  }
+]

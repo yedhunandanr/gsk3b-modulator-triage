@@ -1,0 +1,55 @@
+{
+    "mode": "entry",
+    "pdb_ids": [
+        "6H0U"
+    ],
+    "results": [
+        {
+            "pdb_id": "6H0U",
+            "title": "Glycogen synthase kinase-3 beta (GSK3) complex with a covalent [1,2,4]triazolo[1,5-a][1,3,5]triazine inhibitor",
+            "experimental_method": "X-ray",
+            "resolution": 2.3,
+            "deposit_date": "2018-07-10T00:00:00.000+00:00",
+            "initial_release_date": "2019-05-15T00:00:00.000+00:00",
+            "revision_date": "2025-10-01T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 5,
+            "assembly_count": 1,
+            "unit_cell": {
+                "a": 86.803,
+                "b": 94.542,
+                "c": 106.579,
+                "alpha": 90.0,
+                "beta": 90.0,
+                "gamma": 90.0
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "FKB",
+                    "name": "(2~{R})-3-[7-azanyl-5-(cyclohexylamino)-[1,2,4]triazolo[1,5-a][1,3,5]triazin-2-yl]-2-cyano-propanamide"
+                },
+                {
+                    "entity_id": "3",
+                    "comp_id": "MLI",
+                    "name": "MALONATE ION"
+                },
+                {
+                    "entity_id": "4",
+                    "comp_id": "GOL",
+                    "name": "GLYCEROL"
+                },
+                {
+                    "entity_id": "5",
+                    "comp_id": "CL",
+                    "name": "CHLORIDE ION"
+                },
+                {
+                    "entity_id": "6",
+                    "comp_id": "NA",
+                    "name": "SODIUM ION"
+                }
+            ]
+        }
+    ]
+}

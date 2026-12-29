@@ -1,0 +1,45 @@
+{
+    "mode": "entry",
+    "pdb_ids": [
+        "4J71"
+    ],
+    "results": [
+        {
+            "pdb_id": "4J71",
+            "title": "Crystal Structure of GSK3b in complex with inhibitor 1R",
+            "experimental_method": "X-ray",
+            "resolution": 2.31,
+            "deposit_date": "2013-02-12T00:00:00.000+00:00",
+            "initial_release_date": "2013-03-20T00:00:00.000+00:00",
+            "revision_date": "2024-11-20T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "nonpolymer_entity_count": 3,
+            "assembly_count": 2,
+            "unit_cell": {
+                "a": 63.38,
+                "b": 67.116,
+                "c": 67.44,
+                "alpha": 99.8,
+                "beta": 102.94,
+                "gamma": 89.94
+            },
+            "ligands": [
+                {
+                    "entity_id": "2",
+                    "comp_id": "1JX",
+                    "name": "(2R)-2-methyl-1,4-dihydropyrido[2,3-b]pyrazin-3(2H)-one"
+                },
+                {
+                    "entity_id": "3",
+                    "comp_id": "SO4",
+                    "name": "SULFATE ION"
+                },
+                {
+                    "entity_id": "4",
+                    "comp_id": "CL",
+                    "name": "CHLORIDE ION"
+                }
+            ]
+        }
+    ]
+}

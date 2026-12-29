@@ -1,0 +1,52 @@
+{
+  "top_n": 25,
+  "pairwise_tanimoto": {
+    "mean": 0.19778474552141703,
+    "median": 0.12844036697247707,
+    "min": 0.035398230088495575,
+    "max": 0.8620689655172413,
+    "pct_ge_0.5": 8.333333333333332,
+    "pct_ge_0.7": 3.3333333333333335
+  },
+  "cluster_vs_rest_mean_sim": 0.13198543970274998,
+  "cluster_vs_rest_median_sim": 0.1401302167880729,
+  "mcs": {
+    "num_atoms": 19,
+    "smarts": "[#6]-[#7]1:[#6]:[#6](:[#6]2:[#6]:1:[#6]:[#6]:[#6]:[#6]:2)-[#6]1=[#6](-[#6]:,-[#6])-[#6](-[#7]-[#6]-1=[#8])=[#8]"
+  },
+  "descriptor_medians": {
+    "median_top": {
+      "MolWt": 444.539,
+      "MolLogP": 3.278,
+      "TPSA": 91.95,
+      "NumRotatableBonds": 4.0,
+      "FractionCSP3": 0.259,
+      "RingCount": 5.0,
+      "HeavyAtomCount": 31.0,
+      "NHOHCount": 2.0,
+      "NumAromaticRings": 4.0
+    },
+    "median_rest": {
+      "MolWt": 349.819,
+      "MolLogP": 3.228,
+      "TPSA": 75.51,
+      "NumRotatableBonds": 4.0,
+      "FractionCSP3": 0.152,
+      "RingCount": 4.0,
+      "HeavyAtomCount": 24.0,
+      "NHOHCount": 2.0,
+      "NumAromaticRings": 3.0
+    },
+    "delta": {
+      "MolWt": 94.72,
+      "MolLogP": 0.05,
+      "TPSA": 16.44,
+      "NumRotatableBonds": 0.0,
+      "FractionCSP3": 0.108,
+      "RingCount": 1.0,
+      "HeavyAtomCount": 7.0,
+      "NHOHCount": 0.0,
+      "NumAromaticRings": 1.0
+    }
+  }
+}

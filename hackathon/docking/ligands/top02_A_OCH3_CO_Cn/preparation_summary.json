@@ -1,0 +1,19 @@
+[
+  {
+    "name": "top02_A_OCH3_CO_Cn",
+    "success": true,
+    "input_smiles": "COCc1cccc2c(C3=C(c4coc5cc(CO)ccc45)C(=O)NC3=O)cn(C)c12",
+    "canonical_smiles": "COCc1cccc2c(C3=C(c4coc5cc(CO)ccc45)C(=O)NC3=O)cn(C)c12",
+    "formal_charge": 0,
+    "num_atoms": 31,
+    "num_heavy_atoms": 31,
+    "molecular_weight": 416.137222,
+    "num_rotatable_bonds": 5,
+    "state_index": 0,
+    "protomer_index": null,
+    "tautomer_index": null,
+    "sdf_file": "docking/ligands/top02_A_OCH3_CO_Cn/top02_A_OCH3_CO_Cn/top02_A_OCH3_CO_Cn.sdf",
+    "warnings": [],
+    "error": null
+  }
+]

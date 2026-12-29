@@ -1,0 +1,19 @@
+[
+  {
+    "name": "top10_B_CH2OH_COc_Cn",
+    "success": true,
+    "input_smiles": "Cn1cc(C2=C(c3coc4cc(COC)ccc34)C(=O)NC2=O)c2cc(CO)ccc21",
+    "canonical_smiles": "COCc1ccc2c(C3=C(c4cn(C)c5ccc(CO)cc45)C(=O)NC3=O)coc2c1",
+    "formal_charge": 0,
+    "num_atoms": 31,
+    "num_heavy_atoms": 31,
+    "molecular_weight": 416.137222,
+    "num_rotatable_bonds": 5,
+    "state_index": 0,
+    "protomer_index": null,
+    "tautomer_index": null,
+    "sdf_file": "docking/ligands/top10_B_CH2OH_COc_Cn/top10_B_CH2OH_COc_Cn/top10_B_CH2OH_COc_Cn.sdf",
+    "warnings": [],
+    "error": null
+  }
+]

@@ -1,0 +1,203 @@
+{
+    "name": "3I4B",
+    "input_file": "/home/yedhuu/Projects/hackathon/docking/inputs/3I4B.cif",
+    "success": true,
+    "settings": {
+        "chains": null,
+        "heterogens": "none",
+        "keep_resname": [],
+        "delete_resname": [],
+        "missing_residues": "ignore",
+        "replace_nonstandard": true,
+        "ph": 7.0
+    },
+    "missing_residues": {
+        "missing_residues_mode": "ignore",
+        "missing_residues_detected": [
+            {
+                "chain_index": 0,
+                "chain_id": "A",
+                "insert_index": 0,
+                "residue_names": [
+                    "THR",
+                    "THR",
+                    "SER",
+                    "PHE",
+                    "ALA",
+                    "GLU",
+                    "SER",
+                    "CYS",
+                    "LYS",
+                    "PRO",
+                    "VAL",
+                    "GLN",
+                    "GLN",
+                    "PRO",
+                    "SER",
+                    "ALA",
+                    "PHE",
+                    "GLY"
+                ]
+            },
+            {
+                "chain_index": 0,
+                "chain_id": "A",
+                "insert_index": 6,
+                "residue_names": [
+                    "ASP",
+                    "LYS"
+                ]
+            },
+            {
+                "chain_index": 0,
+                "chain_id": "A",
+                "insert_index": 359,
+                "residue_names": [
+                    "ALA",
+                    "ALA",
+                    "ALA",
+                    "SER",
+                    "THR",
+                    "PRO",
+                    "THR",
+                    "ASN",
+                    "ALA",
+                    "THR",
+                    "ALA",
+                    "ALA",
+                    "SER",
+                    "ASP",
+                    "ALA",
+                    "ASN",
+                    "THR",
+                    "GLY",
+                    "ASP",
+                    "ARG",
+                    "GLY",
+                    "GLN",
+                    "THR",
+                    "ASN",
+                    "ASN",
+                    "ALA",
+                    "ALA",
+                    "SER",
+                    "ALA",
+                    "SER",
+                    "ALA",
+                    "SER",
+                    "ASN",
+                    "SER",
+                    "THR"
+                ]
+            },
+            {
+                "chain_index": 1,
+                "chain_id": "B",
+                "insert_index": 0,
+                "residue_names": [
+                    "THR",
+                    "THR",
+                    "SER",
+                    "PHE",
+                    "ALA",
+                    "GLU",
+                    "SER",
+                    "CYS",
+                    "LYS",
+                    "PRO",
+                    "VAL",
+                    "GLN",
+                    "GLN",
+                    "PRO",
+                    "SER",
+                    "ALA",
+                    "PHE",
+                    "GLY",
+                    "SER",
+                    "MET",
+                    "LYS",
+                    "VAL",
+                    "SER",
+                    "ARG",
+                    "ASP",
+                    "LYS",
+                    "ASP",
+                    "GLY",
+                    "SER"
+                ]
+            },
+            {
+                "chain_index": 1,
+                "chain_id": "B",
+                "insert_index": 347,
+                "residue_names": [
+                    "ARG",
+                    "ILE",
+                    "GLN",
+                    "ALA",
+                    "ALA",
+                    "ALA",
+                    "SER",
+                    "THR",
+                    "PRO",
+                    "THR",
+                    "ASN",
+                    "ALA",
+                    "THR",
+                    "ALA",
+                    "ALA",
+                    "SER",
+                    "ASP",
+                    "ALA",
+                    "ASN",
+                    "THR",
+                    "GLY",
+                    "ASP",
+                    "ARG",
+                    "GLY",
+                    "GLN",
+                    "THR",
+                    "ASN",
+                    "ASN",
+                    "ALA",
+                    "ALA",
+                    "SER",
+                    "ALA",
+                    "SER",
+                    "ALA",
+                    "SER",
+                    "ASN",
+                    "SER",
+                    "THR"
+                ]
+            }
+        ],
+        "missing_residues_detected_count": 5,
+        "missing_residues_will_be_built": false
+    },
+    "nonstandard_residues": {
+        "replace_nonstandard": true,
+        "nonstandard_residues": []
+    },
+    "heterogens_policy": {
+        "heterogens_mode": "none",
+        "keep_resname": [],
+        "delete_resname": [],
+        "policy_impl": "pdbfixer.removeHeterogens"
+    },
+    "atom_completion": {
+        "missing_atoms_count": 106,
+        "missing_terminals_count": 2,
+        "ph": 7.0
+    },
+    "final_counts": {
+        "chains": 2,
+        "residues": 706,
+        "atoms": 11365
+    },
+    "pdb_file": "/home/yedhuu/Projects/hackathon/docking/inputs/3I4B_prepared.pdb",
+    "versions": {
+        "openmm": "8.6.1.dev-b399af4",
+        "pdbfixer": null
+    }
+}
