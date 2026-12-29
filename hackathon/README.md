@@ -4,6 +4,16 @@ Hackathon project: design small-molecule GSK3B inhibitors that increase HSP prod
 
 Pipeline: QSAR triage → SAR analysis → pharmacophore-based analog design → property/toxicity/gap filters → docking.
 
+## Biological Rationale: Why GSK3β → HSPs?
+
+Alzheimer’s disease (AD) is driven in part by protein misfolding—specifically the toxic accumulation of amyloid-β (Aβ) oligomers and hyperphosphorylated tau tangles alongside a declining cellular proteotoxic stress response. Heat Shock Proteins (HSPs), especially **HSP70**, act as molecular chaperones that help neurons maintain proteostasis by refolding damaged proteins, preventing Aβ and tau aggregation, and routing irreparable aggregates for degradation. **GSK3β** sits at a critical upstream bottleneck: overactive GSK3β in AD not only drives tau hyperphosphorylation, it also phosphorylates and represses **HSF1** (Heat Shock Factor 1), the master transcription factor responsible for turning on HSP production. By inhibiting GSK3β, the goal is to relieve that repression on HSF1 and restore protective HSP levels
+
+## References
+- GSK3β & tau pathology: https://pmc.ncbi.nlm.nih.gov/articles/PMC7089874/
+- HSP70 & proteostasis in AD: https://pmc.ncbi.nlm.nih.gov/articles/PMC11864251/ and https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1711422/full
+- GSK3β inhibitors in AD models: https://pmc.ncbi.nlm.nih.gov/articles/PMC10676556/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4313761/
+- Docking structure (PDB 3I4B): https://www.rcsb.org/structure/3i4b
+
 ## Layout
 
 ```
